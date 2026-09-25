@@ -124,15 +124,15 @@ public class OrderEventConsumer {
 
                         // // This line will NEVER execute
 
-                        // throw new RuntimeException(
-                        //         "Simulated business failure"
-                        // );
-                        System.out.println(
-                                        "I claimed the event: " + eventId);
+                        throw new RuntimeException(
+                                "Simulated business failure"
+                        );
+                        // System.out.println(
+                        //                 "I claimed the event: " + eventId);
 
-                        // Business processing here
+                        // // Business processing here
 
-                        acknowledgment.acknowledge();
+                        // acknowledgment.acknowledge();
 
 
 
