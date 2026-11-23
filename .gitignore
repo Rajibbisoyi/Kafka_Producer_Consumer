@@ -36,3 +36,7 @@ build/
 .env
 
 output*.txt
+
+kafka_transactiona*.txt
+
+src*.zip
